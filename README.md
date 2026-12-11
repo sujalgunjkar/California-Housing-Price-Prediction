@@ -5,6 +5,7 @@ Built a machine learning web application that predicts house prices for Californ
 The web app allows users to train the model and run inference directly through a Streamlit interface. It performs data preprocessing, trains a Random Forest model and outputs predicted prices for new data in a downloadable CSV.
 
 ## Deployment 
+**[Launch House Price Prediction🚀](https://california-housing-price-prediction-vfbqcajbqr4urftycbccgk.streamlit.app/)**
 
 ## Key Features
 - Uses Stratified Sampling to ensure fair train-test split based on income categories.
