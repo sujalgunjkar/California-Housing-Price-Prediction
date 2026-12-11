@@ -65,4 +65,4 @@ Make sure housing.csv is present in the same directory before training.
 - Visualize price trends and feature importance.
 
 ## Deployment
-The web app is deployed on Hugging Face Spaces, accessible publicly.
+Theweb app is deployed on Streamlit Community Cloud, accessible publicly.
