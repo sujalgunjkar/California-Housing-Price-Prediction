@@ -41,12 +41,21 @@ def build_pipeline(num_attribs, cat_attribs):
 # Utility: cached loader for model & pipeline 
 @st.cache_resource
 def load_model_and_pipeline():
+
     model = None
     pipeline = None
-    if os.path.exists(MODEL_FILE) and os.path.exists(PIPELINE_FILE):
-        model = joblib.load(MODEL_FILE)
-        pipeline = joblib.load(PIPELINE_FILE)
-    return model, pipeline
+
+    try:
+        if os.path.exists(MODEL_FILE) and os.path.exists(PIPELINE_FILE):
+
+            model = joblib.load(MODEL_FILE)
+            pipeline = joblib.load(PIPELINE_FILE)
+
+        return model, pipeline
+
+    except Exception as e:
+        st.error(f"Error loading model or pipeline: {e}")
+        return None, None
 
 # Training function
 def train_model():
